@@ -1,0 +1,13 @@
+# Secrets and wallets: never commit
+.env
+.env.*
+*.env
+wallet*.json
+*.key
+*.pem
+
+# Runtime state and submission artefacts
+state/
+*.log
+transcripts*.tar.gz
+node_modules/

@@ -1,0 +1,15 @@
+{
+  "name": "btc-trend-perps-bot",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Conservative long-biased BTC perpetuals paper-trading bot for predicted.gg",
+  "license": "MIT",
+  "type": "module",
+  "engines": { "node": ">=22.18" },
+  "scripts": {
+    "bot": "node src/bot.ts",
+    "dry-run": "node src/bot.ts --dry-run",
+    "test": "node --test \"test/*.test.ts\"",
+    "backtest": "node tools/backtest.ts"
+  }
+}

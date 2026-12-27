@@ -1,0 +1,20 @@
+[Unit]
+Description=BTC trend perps paper-trading bot (predicted.gg)
+Wants=network-online.target
+After=network-online.target
+
+[Service]
+WorkingDirectory=/opt/perps-bot
+ExecStart=/usr/bin/node src/bot.ts
+EnvironmentFile=/etc/perps-bot.env
+Environment=STATE_PATH=/var/lib/perps-bot/bot.json
+StateDirectory=perps-bot
+DynamicUser=yes
+Restart=always
+RestartSec=10
+NoNewPrivileges=yes
+ProtectSystem=strict
+ProtectHome=yes
+
+[Install]
+WantedBy=multi-user.target
